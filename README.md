@@ -5,7 +5,7 @@ Made by Salary
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey.svg)
-![Status](https://img.shields.io/badge/status-active-success.svg)
+![Status](https://img.shields.io/badge/status-active-success.svg](https://oskilla.instatus.com)
 
 **Oskilla** is a next-generation external Colorbot optimized for the Roblox environment. By utilizing solely screen pixel capture (GDI) without any memory injection (RPM), it completely bypasses kernel-level anti-cheats (such as Hyperion).
 
